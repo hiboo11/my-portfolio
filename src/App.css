@@ -1,0 +1,348 @@
+/* src/App.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5f0e6;
+  color: #000;
+  font-family: 'Inter', sans-serif; /* ← changed from 'Segoe UI' */
+  line-height: 1.6;
+}
+
+.App {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+/* Hero Section */
+.hero {
+  padding: 120px 0;
+  text-align: center;
+}
+
+.hero {
+  padding: 120px 0;
+  text-align: center;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.hero:hover {
+  transform: translateY(-8px);
+}
+/* About Section */
+.about {
+  padding: 100px 0;
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.about h2 {
+  font-size: 2.4rem;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.about p {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: #222;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.about strong {
+  color: #000;
+  font-weight: 600;
+}
+.about {
+  padding: 100px 0;
+  max-width: 750px;
+  margin: 0 auto;
+  transition: transform 0.4s ease;
+  border-radius: 12px; /* optional: adds shape for hover effect */
+}
+
+.about:hover {
+  transform: translateY(-6px);
+}
+/* Projects Section */
+.projects {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.projects h2 {
+  font-size: 2.4rem;
+  margin-bottom: 40px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.project-card {
+  background: #fff;
+  border: 1px solid #e0d9c9;
+  border-radius: 12px;
+  padding: 24px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.project-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 12px;
+  color: #000;
+}
+
+.project-card p {
+  font-size: 1.05rem;
+  color: #444;
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.project-links a {
+  color: #000;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0 8px;
+  position: relative;
+}
+
+.project-links a:hover {
+  opacity: 0.8;
+}
+
+.project-links a::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: #000;
+  transition: width 0.3s ease;
+}
+
+.project-links a:hover::after {
+  width: 100%;
+}
+.project-card {
+  background: #fff;
+  border: 1px solid #e0d9c9;
+  border-radius: 12px;
+  padding: 24px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+/* Add this to App.css */
+h2 {
+  transition: transform 0.3s ease;
+}
+
+h2:hover {
+  transform: scale(1.03);
+}
+/* Contact Section */
+.contact {
+  padding: 100px 0 120px;
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+  transition: transform 0.4s ease;
+}
+
+.contact:hover {
+  transform: translateY(-6px);
+}
+
+.contact h2 {
+  margin-bottom: 16px;
+}
+
+.contact p {
+  color: #444;
+  margin-bottom: 32px;
+  font-size: 1.1rem;
+}
+
+/* Form Styles */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #000;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.contact-form button {
+  padding: 14px 28px;
+  background: #000;
+  color: #f5f0e6;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.contact-form button:hover {
+  background: #333;
+  transform: translateY(-2px);
+}
+
+/* Email fallback */
+.email-link {
+  margin-top: 20px;
+  font-size: 1.05rem;
+}
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(245, 240, 230, 0.92); /* slightly transparent beige */
+  backdrop-filter: blur(8px); /* subtle frosted glass effect (modern!) */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.nav-logo {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #000;
+  transition: transform 0.2s;
+}
+
+.nav-logo:hover {
+  transform: scale(1.05);
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+.nav-links li {
+  color: #000;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+  padding-bottom: 4px;
+  transition: opacity 0.2s;
+}
+
+.nav-links li:hover {
+  opacity: 0.8;
+}
+
+/* Underline animation on hover */
+.nav-links li::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 1.5px;
+  background: #000;
+  transition: width 0.3s ease;
+}
+
+.nav-links li:hover::after {
+  width: 100%;
+}
+/* Logo Styling */
+/* Designed Logo Badge */
+.nav-logo {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.nav-logo:hover {
+  transform: translateY(-3px);
+}
+
+.logo-badge {
+  width: 42px;
+  height: 42px;
+  background: #000;
+  color: #f5f0e6; /* your beige */
+  border-radius: 8px; /* or 50% for circle */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Inter', 'Helvetica Neue', sans-serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  letter-spacing: -0.5px;
+  transition: 
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+/* Optional: make it a circle instead */
+/* .logo-badge { border-radius: 50%; } */
+
+.nav-logo:hover .logo-badge {
+  background: #111;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.nav-logo:hover {
+  transform: translateY(-2px);
+}
+
+.logo-bracket {
+  color: #888;
+  font-weight: 400;
+  transition: color 0.3s ease;
+}
+
+.nav-logo:hover .logo-bracket {
+  color: #000;
+}
